@@ -6,7 +6,7 @@
 npm run dev
 ```
 
-URL: https://meeting-room-booking-demo.netlify.app/
+URL: [https://meeting-room-booking-demo.netlify.app/](https://meeting-room-booking-demo.netlify.app/)
 
 ### Описание
 
