@@ -6,7 +6,7 @@
 npm run dev
 ```
 
-URL: [http://localhost:3000](http://localhost:3000)
+URL: [https://meeting-room-booking-demo.netlify.app/](https://meeting-room-booking-demo.netlify.app/)
 
 ### Описание
 
