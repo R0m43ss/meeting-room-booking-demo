@@ -1,0 +1,17 @@
+[build]
+  # The Next.js app lives in a subfolder of the repository.
+  base = "my-fullstack-app"
+  # Install the locked dependencies before building, so `next` is always
+  # available even when the build environment hasn't installed them.
+  command = "npm ci && npm run build"
+  # Relative to the base directory. Netlify's Next.js runtime turns this
+  # into static assets plus serverless functions for the API routes.
+  publish = ".next"
+
+[build.environment]
+  # Next.js 16 requires Node.js >= 20.9.
+  NODE_VERSION = "22"
+
+[[plugins]]
+  # Netlify's Next.js runtime: deploys pages, API routes and middleware.
+  package = "@netlify/plugin-nextjs"
